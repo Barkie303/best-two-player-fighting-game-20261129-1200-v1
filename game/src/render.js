@@ -109,15 +109,15 @@ function drawStage(ctx, time) {
     ctx.fillStyle = '#170e2b';
   }
 
-  // One pink neon sign on a near building.
+  // One pink neon sign, hung in the gap between the two title cards.
   ctx.save();
   ctx.shadowColor = '#ff4d8d';
   ctx.shadowBlur = 22;
   ctx.fillStyle = '#ff7ab0';
   ctx.font = 'bold 26px Arial, sans-serif';
   ctx.textAlign = 'left';
-  ctx.fillText('ROOFTOP', 150, 300);
-  ctx.fillText('RUMBLE', 150, 330);
+  ctx.fillText('ROOFTOP', 545, 290);
+  ctx.fillText('RUMBLE', 545, 320);
   ctx.restore();
 
   // The rooftop floor, its edge, and a vent + antenna.
@@ -427,7 +427,7 @@ function drawTitle(ctx, match, input) {
 
 function drawFighterCard(ctx, cx, y, fighter, controls) {
   const def = fighter.def;
-  ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';
+  ctx.fillStyle = 'rgba(0, 0, 0, 0.62)';
   roundRect(ctx, cx - 190, y, 380, 300, 14);
   ctx.fill();
   ctx.strokeStyle = def.body;
@@ -451,7 +451,7 @@ function drawFighterCard(ctx, cx, y, fighter, controls) {
   ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
   ctx.font = '15px Arial, sans-serif';
   controls.forEach((line, i) => {
-    ctx.fillText(line, cx, y + 222 + i * 19);
+    ctx.fillText(line, cx, y + 214 + i * 18);
   });
 }
 
